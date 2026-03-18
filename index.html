@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motivational Speaker</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111;
+            color: #fff;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d') no-repeat center/cover;
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+        }
+
+        .hero p {
+            margin: 15px 0;
+            font-size: 20px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background: orange;
+            color: white;
+            border: none;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .about, .services, .testimonials {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .services .box {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .services .card {
+            width: 30%;
+            padding: 20px;
+            margin: 10px;
+            background: #f4f4f4;
+            border-radius: 10px;
+        }
+
+        .testimonials .card {
+            background: #222;
+            color: white;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        /* Contact */
+        .contact input, .contact textarea {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            .services .card {
+                width: 90%;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>InspireWithMe</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Talks</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<div class="hero">
+    <div>
+        <h2>Unlock Your Potential</h2>
+        <p>Empowering you to achieve greatness</p>
+        <a href="#" class="btn">Book a Session</a>
+    </div>
+</div>
+
+<!-- About -->
+<section class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a professional motivational speaker helping people overcome challenges,
+        build confidence, and achieve their dreams.
+    </p>
+</section>
+
+<!-- Services -->
+<section class="services">
+    <h2>My Talks</h2>
+    <div class="box">
+        <div class="card">
+            <h3>Success Mindset</h3>
+            <p>Learn how to develop a winning mindset.</p>
+        </div>
+        <div class="card">
+            <h3>Career Growth</h3>
+            <p>Tips to grow your career and achieve goals.</p>
+        </div>
+        <div class="card">
+            <h3>Self Confidence</h3>
+            <p>Build strong confidence and leadership skills.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+    <h2>Testimonials</h2>
+    <div class="card">
+        <p>"Amazing speaker! Changed my life completely."</p>
+        <h4>- Client A</h4>
+    </div>
+    <div class="card">
+        <p>"Highly inspiring and motivating session."</p>
+        <h4>- Client B</h4>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact">
+    <h2>Contact Me</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <textarea rows="5" placeholder="Your Message"></textarea><br>
+    <button class="btn">Send Message</button>
+</section>
+
+<footer>
+    <p>© 2026 InspireWithMe | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
